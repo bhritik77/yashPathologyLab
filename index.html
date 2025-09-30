@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yash Pathology Lab</title>
+
+    <!-- Linking Tailwind -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+<body>
+
+   <!-- Navbar -->
+<header class="bg-blue-600 text-white shadow-md">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between items-center h-16">
+
+      <!-- Logo + Name -->
+      <div class="flex items-center space-x-3">
+        <img src="images/logo.jpg" alt="Lab Logo" class="w-10 h-10 rounded-full border-2 border-white">
+        <a href="#" class="text-xl font-bold">Yash Pathology Lab</a>
+      </div>
+
+      <!-- Desktop Menu -->
+      <nav class="hidden md:flex space-x-8">
+        <a href="#" class="hover:text-blue-200">Home</a>
+        <a href="#about" class="hover:text-blue-200">About Us</a>
+        <a href="#services" class="hover:text-blue-200">Services</a>
+        <a href="#gallery" class="hover:text-blue-200">Gallery</a>
+        <a href="#contact" class="hover:text-blue-200">Contact</a>
+      </nav>
+
+      <!-- Mobile Menu Button -->
+      <div class="md:hidden">
+        <button id="menu-btn" class="focus:outline-none">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="hidden md:hidden bg-blue-700">
+    <a href="#" class="block px-4 py-2 hover:bg-blue-500">Home</a>
+    <a href="#about" class="block px-4 py-2 hover:bg-blue-500">About Us</a>
+    <a href="#services" class="block px-4 py-2 hover:bg-blue-500">Services</a>
+    <a href="#gallery" class="block px-4 py-2 hover:bg-blue-500">Gallery</a>
+    <a href="#contact" class="block px-4 py-2 hover:bg-blue-500">Contact</a>
+  </div>
+</header>
+
+
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
